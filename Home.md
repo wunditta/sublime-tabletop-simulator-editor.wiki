@@ -11,7 +11,7 @@ This is the full list of available commands. Depending on context and usability 
 | | | |
 | **Save & Play Current** | Sends the active script file to TTS via the Save & Play function (only saves the scripts and UI, and restores the game to its saved state) with the new scripts.<br>TTS requires to push the Lua and UI XML for an object, otherwise the not provided part becomes empty. Therefore, always both files are pushed, regardless which one you have open.<br>Note: pushing a script for an object, which does not exist in the 3D world, is silently ignored by TTS. | TTS API
 | **Save & Play Open** | Like above, but only scripts currently open in Sublime are pushed to TTS (with their partner file) | TTS API
-| **Save & Play All** | Like above but pushes all project scripts to TTS.<br>**On history folder (side bar)**: Restores the history state (see [History])<br>**On folder outside script folder (side bar)**: If this folder is holding a `Global.-1.lua` script it will be offered to send all files in that folder to TTS with Save & Play. | TTS API
+| **Save & Play All** | Like above but pushes all project scripts to TTS.<br>**On history folder (side bar)**: Restores the history state (see [[History]])<br>**On folder outside script folder (side bar)**: If this folder is holding a `Global.-1.lua` script it will be offered to send all files in that folder to TTS with Save & Play. | TTS API
 | **Save & Play Current to Selected** | The script in the current view is written to the selected (by the host) object(s) in TTS. If no object is selected it is written as the **Global** script.
 | **Save Needed Files on Save & Play** | A checkbox for Save & Play to save all unsaved files, which are needed to push, automatically. | Sublime
 | | | |
