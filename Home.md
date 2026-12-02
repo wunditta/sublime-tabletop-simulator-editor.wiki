@@ -32,7 +32,7 @@ This is the full list of available commands. Depending on context and usability 
 | **Show / Hide TTS Console**  | the panel with print output, Lua errors and status lines, and the console input line. With `"show_panel_on_output": false` the panel stays in the background and Lua errors reported by TTS come up in a dialog instead. | Sublime
 | **Start / Stop Listener** | Start or stop the listener by hand, see below. | TTS API
 | | | |
-| **New Project…** | Creates a new TTS project, see section [New Project](../README.md#getting-started). | Sublime
+| **New Project…** | Creates a new TTS project, see section [New Project](../blob/main/README.md#getting-started). | Sublime
 | **Rename Script Folder…**<br>*(script folder in side bar)* | Renames the script folder and updates all project accordingly. Do not use Sublime's "Rename…". | Sublime
 | **Settings** | Within a project three columns are shown (defaults, user/package settings, project settings); see "Usage" for more info. | Sublime
 
