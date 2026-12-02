@@ -15,7 +15,7 @@ This is the full list of available commands. Depending on context and usability 
 | **Save & Play Current to Selected** | The script in the current view is written to the selected (by the host) object(s) in TTS. If no object is selected it is written as the **Global** script.
 | **Save Needed Files on Save & Play** | A checkbox for Save & Play to save all unsaved files, which are needed to push, automatically. | Sublime
 | | | |
-| **Read Scripts from Save File…** | Reads all scripts directly from a TTS save file. This also covers objects in containers and TTS does not need to run. See [Read/Write from Save Files](#read/write-from-save-files). | Local
+| **Read Scripts from Save File…** | Reads all scripts directly from a TTS save file. This also covers objects in containers and TTS does not need to run. See [Read/Write from Save Files](#readwrite-from-save-files). | Local
 | **Write Scripts to Save File…** | Writes all scripts directly to a TTS save file. See **Read/Write from Save Files**. | Local
 | **Replace Resource URL…** | Replaces an URL (image, model, ...) everywhere in a save file. The old URL can be picked from the ones of a selected object in TTS, or is pasted; the new URL is prefilled with clipboard. | Local
 | **Update Resource URLs…** | Updates the resource URLs in a save file to GitHub (either replaces Steam cloud URLs or updates GitHub URLs if the files changed). See **Images on GitHub** below. | Local
