@@ -1,6 +1,29 @@
 # Usage
 
 ## Commands
+1. Start TTS and load the game you want to edit
+2. Create a separate project for each game you work on (also see [Sublime Projects](https://www.sublimetext.com/docs/projects.html)), either by:
+    * **Tools > Tabletop Simulator > New Project...**: 
+      1. In the "Select Folder" dialog choose (or create) the project folder.
+      2. The Sublime project file will be written into this folder (the same name is suggested, which you can change), and a subfolder `scripts` is created as script folder.
+      3. The settings window is opened automatically.
+    * **Manually**:
+      1. It is recommended to have separate folders for each project (however, there are no special requirements other than Sublime has by itself). At least it is recommended to create a (sub)folder for the TTS scripts ("scripts" by default; all other files you may want to keep out of this folder (e.g. in the project folder, but this is not required)).
+      2. Save the Sublime project (Project > Save Project as...). Recommended is to save it to the project folder.
+      3. Add the project folder to the project (Project > Add Folders to Project...). Note: This folder (first added) is used as script folder automatically unless the script folder is set in the project settings (`script_folder`). So a typical setup would be:
+          ```
+          ├── Project 1/
+          │   └── scripts/
+          └── Project 2/
+              ├── includes/
+              ├── resources/
+              └── scripts/        
+          ```
+3. Edit settings: **Preferences > Package Settings > Tabletop Simulator Editor > Settings**. You will see a 3 column layout:
+    * Default settings (left; read only)
+    * Package/User settings (middle): Copy any settings from default, which should be applied to all projects.
+    * Project settings (right; same as Project > Edit Project): Copy the settings, which should be project specific, from default and insert under `"settings" > "tts_editor"`. Any settings can be used here.
+
 
 This is the full list of available commands. Depending on context and usability only some of them are shown for each access method listed below. All usage of "TTS API" require TTS to be running (and the proper game loaded).
 
