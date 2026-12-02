@@ -25,7 +25,7 @@ This is the full list of available commands. Depending on context and usability 
 | **Merge Includes**<br>**Split Includes** | Inserts referenced files into the script or splits a merged file into its parts. See "Include" below. | Local
 | | | |
 | **Goto Documentation** | Opens the documentation of a function from own markdown/TTS/Lua. See "Goto Documentation" below. | -
-| **Execute Selection**<br>**Execute File** | Directly executes code in TTS. See [Execute & Highlight](#Execute & Highlight) below for details. | TTS API
+| **Execute Selection**<br>**Execute File** | Directly executes code in TTS. See [Execute & Highlight](#Execute--Highlight), [Execute & Highlight](#Execute-Highlight), [Execute & Highlight](#Execute-&-Highlight) below for details. | TTS API
 | **Highlight Selection** | Evaluates the selection or the word under the cursor and highlights every object. See **Highli | TTS API
 | **Highlight Script's Object** | Exclusive to object scripts to highlight the parent object for the script. | TTS API
 | | | |
