@@ -1,7 +1,7 @@
 # Usage
 
 ## Commands
-1. Start TTS and load the game you want to edit
+1. Start TTS and load the game you want to edit<sup>1)</sup>
 2. Create a separate project for each game you work on (also see [Sublime Projects](https://www.sublimetext.com/docs/projects.html)), either by:
     * **Tools > Tabletop Simulator > New Project...**: 
       1. In the "Select Folder" dialog choose (or create) the project folder.
